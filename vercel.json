@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/timer.gif", "destination": "/api/timer" }
+  ]
+}
