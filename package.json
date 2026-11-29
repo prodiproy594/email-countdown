@@ -1,0 +1,7 @@
+{
+  "name": "email-countdown-timer",
+  "version": "1.0.0",
+  "dependencies": {
+    "gifenc": "^1.0.3"
+  }
+}
